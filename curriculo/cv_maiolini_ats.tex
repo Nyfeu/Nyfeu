@@ -125,14 +125,15 @@ Inglês: intermediário.\par
 \begin{itemize}
   \item Desenvolvimento integral de plataforma automatizada de posicionamento
         angular em dois eixos (CAD, fabricação aditiva, eletrônica, firmware e
-        aplicativo de operação), com posicionamento em malha fechada por
-        encoders magnéticos absolutos. Empregada como referência angular na
-        calibração de acelerômetros MEMS, com resultados publicados no
-        COBRAE/GEOSUL 2025.
-  \item Firmware em C para ESP32 e MSP430 sobre FreeRTOS, com filtros digitais
-        aplicados à cadeia de aquisição de sinais dos sensores.
-  \item Dashboards em Python para bancada de testes e aplicativo em Flutter
-        para operação.
+        aplicativos), empregada como referência angular na calibração de
+        acelerômetros MEMS, com resultados publicados no COBRAE/GEOSUL 2025.
+  \item Modelagem lagrangiana do mecanismo e projeto de controle robusto
+        baseado no modelo: PI com alimentação direta de velocidade, trajetórias
+        em curva S e malha fechada por encoders magnéticos absolutos, com
+        recuperação automática de perda de passo.
+  \item Firmware em C/C++ para ESP32 e MSP430 sobre FreeRTOS, com filtros
+        digitais na aquisição dos sensores; aplicativos de operação em Python
+        (PyQt) e Flutter (BLE), com publicação via GitHub Actions.
 \end{itemize}
 
 \espaco
