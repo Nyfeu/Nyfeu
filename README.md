@@ -1,5 +1,5 @@
 <h1 align="center">Olá! Eu sou André Maiolini 🖖</h1>
-<h3 align="center">Engenheiro Mecânico ⚙️ | Graduando em Engenharia de Computação 🖥️</h3>
+<h3 align="center">Engenheiro Mecânico e de Computação ⚙️🖥️</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/andremaiolini" target="_blank">
@@ -14,7 +14,7 @@
 
 ### Sobre mim
 
-Sou formado em **Engenharia Mecânica** pelo **Instituto Mauá de Tecnologia (IMT)** (com distinção como melhor aluno da turma) e atualmente estou cursando **Engenharia de Computação** na mesma instituição. 
+Sou formado em **Engenharia Mecânica** (com distinção como melhor aluno da turma) e em **Engenharia de Computação** pelo **Instituto Mauá de Tecnologia (IMT)**. 
 
 Minha trajetória transita entre a modelagem de sistemas físicos e o desenvolvimento de arquiteturas computacionais. Tenho focado minha atuação e pesquisa em:
 - 🔭 **Controle e Sistemas Dinâmicos:** Malhas de controle, filtros digitais e sistemas de tempo real.
